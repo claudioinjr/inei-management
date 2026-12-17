@@ -162,7 +162,7 @@ const SOL = [
  {id:"copdemo",n:"Copiloto de Gestão (demonstração)",a:3,d:0,p:0,m:false,dor:"Curiosidade em usar IA na gestão.",e:"Amostra aberta do assistente neste site.",pz:"Agora"},
  {id:"mapaia",n:"Mapa de automação e agentes",a:3,d:1,p:9000,m:false,dor:"Não saber onde a IA dá retorno.",e:"Processos priorizados por ganho e esforço, com desenho dos agentes e estimativa de retorno.",pz:"3 semanas"},
  {id:"copiloto",n:"Copiloto de Gestão com IA",a:3,d:2,p:22000,m:false,dor:"Dono sozinho nas decisões.",e:"Assistente com os dados da empresa, relatório semanal, alertas e pauta da reunião de gestão.",pz:"4 a 8 semanas"},
- {id:"agentes",n:"Implantação com agentes",a:3,d:2,p:22000,m:false,dor:"Horas de trabalho repetitivo todos os dias.",e:"Um ou mais agentes do catálogo, com piloto supervisionado e meta assinada.",pz:"6 a 14 semanas"},
+ {id:"agentes",n:"Implantação com agentes",a:3,d:2,p:22000,m:false,dor:"Horas de trabalho repetitivo todos os dias.",e:"Um ou mais agentes do catálogo, com piloto supervisionado e meta combinada.",pz:"6 a 14 semanas"},
  {id:"opia",n:"Operação Assistida por IA",a:3,d:3,p:90000,m:false,dor:"Quer escalar sem inchar a equipe.",e:"Diagnóstico, Copiloto do Dono, três a cinco agentes e três meses de direção de operações.",pz:"4 a 6 meses"},
  {id:"trein",n:"Treinamento de equipes",a:4,d:0,p:4000,m:false,dor:"Equipe que não sustenta o padrão.",e:"Trilhas em gestão, processos, melhoria contínua e uso de IA, presencial ou on-line.",pz:"1 dia a 3 meses"},
  {id:"poli",n:"Matriz de polivalência",a:4,d:1,p:3500,m:false,dor:"Dependência de pessoas-chave.",e:"Mapa de quem sabe fazer o quê, risco de dependência e plano de capacitação.",pz:"2 semanas"},
