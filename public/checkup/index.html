@@ -1,0 +1,98 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Checkup de Gestão | Inei Management</title>
+<meta name="description" content="Checkup de Gestão gratuito: 24 afirmações, nota de 0 a 100 nas oito frentes e as três prioridades da sua empresa.">
+<meta property="og:title" content="Checkup de Gestão | Inei Management">
+<meta property="og:description" content="Checkup de Gestão gratuito: 24 afirmações, nota de 0 a 100 nas oito frentes e as três prioridades da sua empresa.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://inei-management.web.app/checkup/">
+<meta property="og:image" content="https://inei-management.web.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/bodoni-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="../style.css">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../"><b>Inei</b><span>Management</span></a>
+    <ul><li><a href="../checkup/" aria-current="page">Checkup</a></li><li><a href="../solucoes/">Soluções</a></li><li><a href="../metodo/">Método</a></li><li><a href="../ia/">IA</a></li><li><a href="../duvidas/">Dúvidas</a></li></ul>
+    <a class="btn btn-wine" href="../contato/">Conversar</a>
+  </div>
+</header>
+<main>
+<section id="checkup">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Checkup de Gestão · gratuito · cerca de 8 minutos</p>
+      <h1 class="ph">Veja a nota da sua empresa nas oito frentes</h1>
+      <p class="lead">24 afirmações, uma por vez. O resultado aparece aqui, com o mapa das oito frentes e as três prioridades.</p>
+    </div>
+    <form class="lead gate" id="gateCheckup" data-gate novalidate>
+      <div><p class="eyebrow">Antes de começar</p><h3>Libere o seu Checkup de Gestão</h3><p class="note" style="margin-top:.3rem">Informe o seu contato para começar. Ao terminar, você vê a nota na hora e eu te mando, pelo WhatsApp, o que fazer primeiro.</p></div>
+      <div class="lg">
+        <label class="f">Nome<input type="text" name="nome" autocomplete="name" required></label>
+        <label class="f">WhatsApp com DDD<input type="tel" name="wa" autocomplete="tel" inputmode="tel" placeholder="(31) 9 0000-0000" required></label>
+        <label class="f">E-mail<input type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <label class="ck"><input type="checkbox" name="aut" required><span>Autorizo a Inei Management a entrar em contato comigo pelo WhatsApp ou e-mail para falar do meu resultado. Veja a <a href="../duvidas/#privacidade">política de privacidade</a>.</span></label>
+      <p class="err" role="alert"></p>
+      <div class="btns-g"><button class="btn btn-gold" type="submit">Liberar meu Checkup</button><span class="note">Grátis · leva poucos minutos · resultado na hora</span></div>
+    </form>
+    <div class="checkup" data-gated>
+      <div class="panel" id="quiz">
+        <div class="q-meta"><b id="qFront">Estratégia</b><span class="num" id="qCount">1 de 24</span></div>
+        <div class="progress"><i id="qBar"></i></div>
+        <p class="q-text" id="qText"></p>
+        <div class="scale" id="qScale" role="group" aria-label="Quanto essa afirmação descreve sua empresa"></div>
+        <div class="q-nav">
+          <button class="linkbtn" id="qBack" type="button">Voltar</button>
+          <button class="linkbtn" id="qReset" type="button">Recomeçar</button>
+        </div>
+      </div>
+      <div class="panel" id="result" aria-live="polite">
+        <div class="result-top">
+          <div>
+            <p class="example-tag" id="resTag">Exemplo de resultado</p>
+            <p class="score num" id="resScore">48<small> / 100</small></p>
+          </div>
+          <span class="pill" id="resLevel" style="color:var(--warn)">Em construção</span>
+        </div>
+        <div class="radar-box" id="radar"></div>
+        <p class="note" id="exHint" style="text-align:center">Responda as afirmações para ver sua nota por frente e as três prioridades.</p>
+        <table class="ftable" id="ftable" aria-label="Pontuação por frente"></table>
+        <div class="prio" id="prio"></div>
+        <p class="disclaim">Autoavaliação: o resultado reflete as respostas informadas e serve para orientar a conversa. Não é auditoria, certificação nem o Diagnóstico de Gestão. Cada frente recebe a média das suas três respostas, convertida para uma escala de 0 a 100; a nota geral é a média das oito frentes.</p>
+        <div style="margin-top:1.4rem;display:grid;gap:.6rem">
+          <div id="resPrev" hidden><p class="note" style="margin-bottom:.4rem">Vamos abrir o WhatsApp com esta mensagem. Você pode editar antes de enviar.</p><div class="preview" id="resMsg"></div></div>
+          <a class="btn btn-wine" href="../contato/" id="resCta">Agendar conversa de diagnóstico</a>
+          <button class="btn btn-line" type="button" id="resSol" hidden>Ver soluções para minhas frentes</button>
+          <p class="note" id="resNote">Responda as 24 afirmações para ver o seu resultado e enviá-lo direto pelo WhatsApp. A conversa dura 45 minutos, sem custo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="lead-sec" style="padding-block:0 2.4rem;border-top:0"><div class="wrap">
+  <form class="lead" id="leadCheckup" data-lead novalidate hidden>
+    <div><p class="eyebrow">Próximo passo</p><h3>Receba o seu plano de prioridades</h3><p class="note" style="margin-top:.3rem">Deixe o seu contato e eu te mando, pelo WhatsApp, o que fazer primeiro nas três frentes mais fracas. É grátis.</p></div>
+    <div class="lg">
+      <label class="f">Nome<input type="text" name="nome" autocomplete="name" required></label>
+      <label class="f">WhatsApp com DDD<input type="tel" name="wa" autocomplete="tel" inputmode="tel" placeholder="(31) 9 0000-0000" required></label>
+      <label class="f">E-mail<input type="email" name="email" autocomplete="email" required></label>
+    </div>
+    <label class="ck"><input type="checkbox" name="aut" required><span>Autorizo a Inei Management a entrar em contato comigo pelo WhatsApp ou e-mail para falar do meu resultado. Veja a <a href="../duvidas/#privacidade">política de privacidade</a>.</span></label>
+    <p class="err" role="alert"></p>
+    <div><button class="btn btn-gold" type="submit">Enviar e receber meu plano</button></div>
+  </form>
+</div></section><section class="next"><div class="wrap"><p>Quer ver as soluções antes?</p><div><a class="btn btn-line" href="../solucoes/">Ver soluções</a><a class="btn btn-line" href="https://wa.me/5531988597332?text=Ol%C3%A1%2C%20Cl%C3%A1udio.%20Vim%20pelo%20site%20e%20quero%20conversar%20a%20respeito%20da%20gest%C3%A3o%20da%20minha%20empresa." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Inei Management · Belo Horizonte, MG · atendimento em todo o Brasil e exterior</span>
+    <nav aria-label="Rodapé"><a href="../">Início</a><a href="../calculadora/">Calculadora</a><a href="../copiloto/">Copiloto</a><a href="../pequeno-negocio/">Pequeno negócio</a><a href="../solo/">Trabalho solo</a><a href="../kit/">Kit Dono Livre</a><a href="../contato/">Contato</a><a href="../duvidas/#privacidade">Privacidade</a></nav>
+  </div>
+</footer>
+<script src="../app.js"></script>
+</body></html>

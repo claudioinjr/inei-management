@@ -1,0 +1,167 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Checkup Solo | Inei Management</title>
+<meta name="description" content="Para quem trabalha sozinho: Checkup Solo gratuito de preço, caixa, clientes e tempo, com resultado na hora.">
+<meta property="og:title" content="Checkup Solo | Inei Management">
+<meta property="og:description" content="Para quem trabalha sozinho: Checkup Solo gratuito de preço, caixa, clientes e tempo, com resultado na hora.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://inei-management.web.app/solo/">
+<meta property="og:image" content="https://inei-management.web.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/bodoni-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="../style.css">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../"><b>Inei</b><span>Management</span></a>
+    <ul><li><a href="../checkup/">Checkup</a></li><li><a href="../solucoes/">Soluções</a></li><li><a href="../metodo/">Método</a></li><li><a href="../ia/">IA</a></li><li><a href="../duvidas/">Dúvidas</a></li></ul>
+    <a class="btn btn-wine" href="../contato/">Conversar</a>
+  </div>
+</header>
+<main>
+<style>
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;max-width:820px}
+@media (max-width:560px){.offers{grid-template-columns:1fr}}
+.offer{border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;background:var(--surface);display:grid;gap:.7rem;align-content:start;transition:border-color .25s}
+.offer.hl{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.offer .ohead{display:flex;gap:.8rem;align-items:center}
+.offer .tico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:var(--gold-dim);border:1px solid rgba(201,162,74,.35);flex:none}
+.offer b{display:block;font-family:var(--f-display);font-weight:500;font-size:1.2rem;line-height:1.15}
+.offer small{color:var(--muted);font-size:.8rem}
+.offer .price{font:500 1.8rem var(--f-display);color:var(--gold-soft)}
+.offer ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.9rem;display:grid;gap:.3rem}
+.offer .btn{justify-self:start}
+.sq{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--s3);align-items:start}
+@media (max-width:860px){.sq{grid-template-columns:1fr}}
+.qcard{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:1.2rem;display:grid;gap:1rem}
+.qtop{display:flex;justify-content:space-between;gap:1rem;font:500 .74rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.qbar{height:4px;border-radius:2px;background:var(--line);overflow:hidden}.qbar i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.qtext{font:500 1.35rem/1.25 var(--f-display);min-height:3.4em}
+.qopts{display:grid;gap:.4rem}
+.qopts button{text-align:left;background:var(--bg);border:1px solid var(--control);border-radius:10px;padding:.65rem .8rem;color:var(--ink);font:600 .92rem var(--f-body);cursor:pointer}
+.qopts button:hover,.qopts button[aria-pressed="true"]{border-color:var(--gold);background:var(--gold-dim)}
+.qnav{display:flex;justify-content:space-between;gap:.6rem}
+.qnav button{background:none;border:0;color:var(--muted);font:600 .86rem var(--f-body);cursor:pointer;padding:.3rem 0}
+.res{border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:grid;gap:.9rem;background:var(--surface)}
+.res svg{width:100%;max-width:300px;display:block;margin:0 auto}
+.score{font:500 2.8rem var(--f-display);color:var(--gold-soft);line-height:1}
+.frows{display:grid;gap:.45rem}
+.frow{display:grid;grid-template-columns:90px 1fr 40px;gap:.6rem;align-items:center;font-size:.88rem}
+.frow .b{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.frow .b i{display:block;height:100%;background:var(--gold)}
+.frow.low .b i{background:var(--wine-text)}
+.frow span:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.tip{border-left:2px solid var(--wine-text);padding-left:.9rem;font-size:.92rem;margin-top:.4rem}
+@media (prefers-reduced-motion:reduce){.qbar i,.offer{transition:none}}
+</style>
+<section id="solo">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Para quem trabalha sozinho</p>
+      <h1 class="ph">Você é a empresa inteira. Vamos organizar o essencial.</h1>
+      <p class="lead">Preço, caixa, clientes e tempo. Sem equipe para dividir, sem processo complicado.</p>
+    </div>
+    <form class="lead gate" id="gateSolo" data-gate novalidate>
+      <div><p class="eyebrow">Antes de começar</p><h3>Libere o seu Checkup Solo</h3><p class="note" style="margin-top:.3rem">Informe o seu contato para começar. Ao terminar, você vê o resultado na hora e eu te mando, pelo WhatsApp, por onde começar.</p></div>
+      <div class="lg">
+        <label class="f">Nome<input type="text" name="nome" autocomplete="name" required></label>
+        <label class="f">WhatsApp com DDD<input type="tel" name="wa" autocomplete="tel" inputmode="tel" placeholder="(31) 9 0000-0000" required></label>
+        <label class="f">E-mail<input type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <label class="ck"><input type="checkbox" name="aut" required><span>Autorizo a Inei Management a entrar em contato comigo pelo WhatsApp ou e-mail para falar do meu resultado. Veja a <a href="../duvidas/#privacidade">política de privacidade</a>.</span></label>
+      <p class="err" role="alert"></p>
+      <div class="btns-g"><button class="btn btn-gold" type="submit">Liberar meu Checkup</button><span class="note">Grátis · leva poucos minutos · resultado na hora</span></div>
+    </form>
+    <div class="sq" data-gated>
+      <div class="qcard" id="qcard" aria-live="polite">
+        <div class="qtop"><span id="qFront">Checkup Solo</span><span id="qNum">1 de 12</span></div>
+        <div class="qbar"><i id="qBar"></i></div>
+        <p class="qtext" id="qText"></p>
+        <div class="qopts" id="qOpts"><button type="button" data-v="1">Discordo totalmente</button><button type="button" data-v="2">Discordo</button><button type="button" data-v="3">Em parte</button><button type="button" data-v="4">Concordo</button><button type="button" data-v="5">Concordo totalmente</button></div>
+        <div class="qnav"><button type="button" id="qBack">Voltar</button><button type="button" id="qReset">Recomeçar</button></div>
+      </div>
+      <div class="res" id="res">
+        <p class="eyebrow">Seu resultado</p>
+        <div id="resBody"><p class="note">Responda as 12 afirmações. Leva uns 3 minutos e o resultado aparece aqui.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="lead-sec" style="padding-block:0 2.4rem;border-top:0"><div class="wrap">
+  <form class="lead" id="leadSolo" data-lead novalidate hidden>
+    <div><p class="eyebrow">Próximo passo</p><h3>Receba o seu plano de 30 dias</h3><p class="note" style="margin-top:.3rem">Deixe o seu contato e eu te mando, pelo WhatsApp, por onde começar a organizar preço, caixa, clientes e tempo. É grátis.</p></div>
+    <div class="lg">
+      <label class="f">Nome<input type="text" name="nome" autocomplete="name" required></label>
+      <label class="f">WhatsApp com DDD<input type="tel" name="wa" autocomplete="tel" inputmode="tel" placeholder="(31) 9 0000-0000" required></label>
+      <label class="f">E-mail<input type="email" name="email" autocomplete="email" required></label>
+    </div>
+    <label class="ck"><input type="checkbox" name="aut" required><span>Autorizo a Inei Management a entrar em contato comigo pelo WhatsApp ou e-mail para falar do meu resultado. Veja a <a href="../duvidas/#privacidade">política de privacidade</a>.</span></label>
+    <p class="err" role="alert"></p>
+    <div><button class="btn btn-gold" type="submit">Enviar e receber meu plano</button></div>
+  </form>
+</div></section>
+<section id="ofertas-solo">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Como posso ajudar</p><h2>Duas formas de começar</h2></div>
+    <div class="offers"><article class="offer" id="of-sessao"><div class="ohead"><span class="tico"><svg class="ic lg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Sessão Solo</b><small>90 minutos on-line</small></div></div><p class="price">R$ 297</p><ul><li>Cálculo do valor da sua hora e da tabela de preços</li><li>Caixa do trabalho separado do de casa</li><li>Agenda semanal com horário para vender</li></ul><a class="btn btn-gold" href="https://wa.me/5531988597332?text=Ol%C3%A1%2C%20Cl%C3%A1udio.%20Trabalho%20sozinho%20e%20quero%20a%20Sess%C3%A3o%20Solo." target="_blank" rel="noopener" data-wa="1">Quero a Sessão Solo</a></article><article class="offer" id="of-acomp"><div class="ohead"><span class="tico"><svg class="ic lg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></svg></span><div><b>Acompanhamento Solo</b><small>2 encontros por mês</small></div></div><p class="price">R$ 497/mês</p><ul><li>Revisão de preço, caixa e clientes do mês</li><li>Planilha simples de caixa e de clientes</li><li>Ajuste da rotina para crescer sem se esgotar</li></ul><a class="btn btn-line" href="https://wa.me/5531988597332?text=Ol%C3%A1%2C%20Cl%C3%A1udio.%20Trabalho%20sozinho%20e%20quero%20saber%20do%20Acompanhamento%20Solo." target="_blank" rel="noopener" data-wa="1">Quero conversar</a></article></div>
+    <p class="note" style="margin-top:1rem">A forma de pagamento é combinada na conversa. Tem equipe pequena? Veja as <a href="../pequeno-negocio/">ofertas para negócios com até 5 pessoas</a>.</p>
+  </div>
+</section>
+<script>
+(function(){
+const FR=[{"n": "Preço", "q": ["Sei quanto preciso cobrar por hora para pagar minhas contas e ainda sobrar.", "Meus preços estão escritos e eu não dou desconto sem motivo.", "Revejo meus preços pelo menos uma vez por ano."], "t": "Seu preço pode estar abaixo do que o seu trabalho custa. O primeiro passo é calcular o valor da sua hora."}, {"n": "Caixa", "q": ["O dinheiro do trabalho fica separado do dinheiro de casa.", "Sei quanto entrou e quanto sobrou no mês passado.", "Tenho reserva para pelo menos um mês fraco."], "t": "Com o caixa misturado, fica difícil saber se o trabalho dá lucro. Separar as contas resolve metade do problema."}, {"n": "Clientes", "q": ["Sei de onde vêm os meus clientes novos.", "Tenho um horário fixo na semana para buscar clientes, mesmo com a agenda cheia.", "Tenho contrato ou combinado escrito com cada cliente."], "t": "Depender só de indicação gera mês cheio e mês vazio. Uma rotina curta de prospecção deixa a renda mais estável."}, {"n": "Tempo", "q": ["Minha semana tem horário definido para atender, produzir e vender.", "Consigo tirar folga sem perder clientes.", "Uso modelos e ferramentas para não refazer o mesmo trabalho."], "t": "Sem agenda definida, o trabalho do cliente engole o resto. Blocos fixos na semana devolvem tempo para vender e descansar."}];
+const Q=FR.flatMap((f,fi)=>f.q.map(q=>({q,fi})));
+const KEY="inei-solo"; let A=[];
+try{ A=JSON.parse(localStorage.getItem(KEY))||[]; }catch(e){ A=[]; }
+if(!Array.isArray(A)||A.length!==12) A=Array(12).fill(null);
+let cur=Math.max(0,A.findIndex(x=>x===null)); if(A.every(x=>x!==null)) cur=11;
+const $=id=>document.getElementById(id);
+const save=()=>{ try{ localStorage.setItem(KEY,JSON.stringify(A)); }catch(e){} };
+function scores(){ return FR.map((f,fi)=>{ const v=A.slice(fi*3,fi*3+3); return Math.round((v.reduce((a,b)=>a+b,0)/3-1)/4*100); }); }
+function drawQ(){
+  const it=Q[cur]; $("qFront").textContent=FR[it.fi].n; $("qNum").textContent=(cur+1)+" de 12"; $("qText").textContent=it.q;
+  $("qBar").style.width=(A.filter(x=>x!==null).length/12*100)+"%";
+  document.querySelectorAll("#qOpts button").forEach(b=>b.setAttribute("aria-pressed", A[cur]===+b.dataset.v));
+}
+function diamond(s){
+  const c=150,R=100,pt=(i,r)=>[c+r*Math.cos(-Math.PI/2+i*Math.PI/2), c+r*Math.sin(-Math.PI/2+i*Math.PI/2)];
+  let g=""; [.25,.5,.75,1].forEach(k=>{ g+='<polygon points="'+[0,1,2,3].map(i=>pt(i,R*k).join(",")).join(" ")+'" fill="none" stroke="var(--line)"/>'; });
+  [0,1,2,3].forEach(i=>{ const [x,y]=pt(i,R); g+='<line x1="'+c+'" y1="'+c+'" x2="'+x+'" y2="'+y+'" stroke="var(--line)"/>'; });
+  g+='<polygon points="'+s.map((v,i)=>pt(i,R*Math.max(.05,v/100)).join(",")).join(" ")+'" fill="rgba(201,162,74,.22)" stroke="var(--gold)" stroke-width="2" stroke-linejoin="round"/>';
+  s.forEach((v,i)=>{ const [x,y]=pt(i,R*Math.max(.05,v/100)); g+='<circle cx="'+x+'" cy="'+y+'" r="5" fill="'+(v<40?"var(--wine-text)":"var(--gold-soft)")+'"/>'; });
+  const lab=[[c,c-R-16,"middle"],[c+R+12,c+5,"start"],[c,c+R+26,"middle"],[c-R-12,c+5,"end"]];
+  FR.forEach((f,i)=>{ g+='<text x="'+lab[i][0]+'" y="'+lab[i][1]+'" text-anchor="'+lab[i][2]+'" fill="var(--ink)" font-size="13" font-weight="600" font-family="Manrope,sans-serif">'+f.n+'</text>'; });
+  return '<svg viewBox="-40 0 380 300" role="img" aria-label="Mapa das quatro frentes">'+g+'</svg>';
+}
+function drawRes(){
+  if(A.some(x=>x===null)){ return; }
+  const s=scores(), tot=Math.round(s.reduce((a,b)=>a+b,0)/4), low=s.indexOf(Math.min(...s));
+  const nivel= tot<40?"Base frágil":tot<70?"Em organização":"Bem estruturado";
+  const rec = tot<70 ? "sessao" : "acomp";
+  $("resBody").innerHTML='<div style="display:flex;align-items:end;gap:1rem;flex-wrap:wrap"><span class="score">'+tot+'</span><span class="note">de 100 · '+nivel+'</span></div>'+diamond(s)+
+   '<div class="frows">'+FR.map((f,i)=>'<div class="frow'+(s[i]<40?' low':'')+'"><span>'+f.n+'</span><span class="b"><i style="width:'+Math.max(3,s[i])+'%"></i></span><span>'+s[i]+'</span></div>').join("")+'</div>'+
+   '<p class="tip"><b>Comece por '+FR[low].n+'.</b> '+FR[low].t+'</p>'+
+   '<a class="btn btn-gold" id="resWa" target="_blank" rel="noopener">Mandar meu resultado no WhatsApp</a>';
+  const txt="Olá, Cláudio. Fiz o Checkup Solo e tirei "+tot+" de 100 ("+nivel+").\n"+FR.map((f,i)=>f.n+": "+s[i]).join(" · ")+"\nQuero conversar.";
+  const t2 = typeof withOrig==="function" ? withOrig(txt) : txt;
+  $("resWa").href="https://wa.me/5531988597332?text="+encodeURIComponent(t2);
+  document.querySelectorAll(".offer").forEach(o=>o.classList.toggle("hl", o.id==="of-"+rec));
+  window.leadResult = () => "Checkup Solo: "+tot+" de 100 ("+nivel+"). "+FR.map((f,i)=>f.n+": "+s[i]).join(" · ")+". Começar por "+FR[low].n+".";
+}
+document.querySelectorAll("#qOpts button").forEach(b=>b.onclick=()=>{ A[cur]=+b.dataset.v; save(); if(cur<11) cur++; drawQ(); drawRes(); });
+$("qBack").onclick=()=>{ if(cur>0) cur--; drawQ(); };
+$("qReset").onclick=()=>{ window.leadResult=null; A=Array(12).fill(null); cur=0; save(); drawQ(); $("resBody").innerHTML='<p class="note">Responda as 12 afirmações. Leva uns 3 minutos e o resultado aparece aqui.</p>'; document.querySelectorAll(".offer").forEach(o=>o.classList.remove("hl")); };
+drawQ(); drawRes();
+})();
+</script>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Inei Management · Belo Horizonte, MG · atendimento em todo o Brasil e exterior</span>
+    <nav aria-label="Rodapé"><a href="../">Início</a><a href="../calculadora/">Calculadora</a><a href="../copiloto/">Copiloto</a><a href="../pequeno-negocio/">Pequeno negócio</a><a href="../solo/">Trabalho solo</a><a href="../kit/">Kit Dono Livre</a><a href="../contato/">Contato</a><a href="../duvidas/#privacidade">Privacidade</a></nav>
+  </div>
+</footer>
+<script src="../app.js"></script>
+</body></html>

@@ -1,0 +1,80 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Pequeno negócio | Inei Management</title>
+<meta name="description" content="Para negócios com até 5 pessoas: caixa, preço e vendas em ordem, com ofertas de preço fechado.">
+<meta property="og:title" content="Pequeno negócio | Inei Management">
+<meta property="og:description" content="Para negócios com até 5 pessoas: caixa, preço e vendas em ordem, com ofertas de preço fechado.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://inei-management.web.app/pequeno-negocio/">
+<meta property="og:image" content="https://inei-management.web.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/bodoni-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="../style.css">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../"><b>Inei</b><span>Management</span></a>
+    <ul><li><a href="../checkup/">Checkup</a></li><li><a href="../solucoes/">Soluções</a></li><li><a href="../metodo/">Método</a></li><li><a href="../ia/">IA</a></li><li><a href="../duvidas/">Dúvidas</a></li></ul>
+    <a class="btn btn-wine" href="../contato/">Conversar</a>
+  </div>
+</header>
+<main>
+<style>
+.pick{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.pick button{background:var(--surface);border:1px solid var(--control);color:var(--ink);border-radius:999px;padding:.55rem .95rem;font:600 .9rem var(--f-body);cursor:pointer}
+.pick button[aria-pressed="true"]{border-color:var(--gold);background:var(--gold-dim);color:var(--gold-soft)}
+.offers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+@media (max-width:1000px){.offers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.offers{grid-template-columns:1fr}}
+.offer{border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;background:var(--surface);display:grid;gap:.7rem;align-content:start;transition:border-color .25s,transform .25s}
+.offer.hl{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 0 0 1px var(--gold) inset}
+.offer .ohead{display:flex;gap:.8rem;align-items:center}
+.offer .tico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:var(--gold-dim);border:1px solid rgba(201,162,74,.35);flex:none}
+.offer b{display:block;font-family:var(--f-display);font-weight:500;font-size:1.2rem;line-height:1.15}
+.offer small{color:var(--muted);font-size:.8rem}
+.offer .price{font:500 1.8rem var(--f-display);color:var(--gold-soft)}
+.offer ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.9rem;display:grid;gap:.3rem}
+.offer .btn{justify-self:start}
+@media (prefers-reduced-motion:reduce){.offer{transition:none}.offer.hl{transform:none}}
+</style>
+<section id="pequeno">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Para negócios com até 5 pessoas</p>
+      <h1 class="ph">Você faz tudo na empresa. Vamos organizar o essencial.</h1>
+      <p class="lead">Caixa, preço e vendas em ordem, com ofertas de preço fechado e começo rápido.</p>
+    </div>
+    <p class="note">O que você precisa agora?</p>
+    <div class="pick" role="group" aria-label="Escolha o que você precisa"><button type="button" aria-pressed="false" data-of="kit">Quero começar sozinho, no meu ritmo</button><button type="button" aria-pressed="false" data-of="sessao">Quero clareza do que fazer primeiro</button><button type="button" aria-pressed="false" data-of="express">Quero um raio-x do caixa, do preço e das vendas</button><button type="button" aria-pressed="false" data-of="mensal">Quero alguém do meu lado toda semana</button></div>
+  </div>
+</section>
+<section id="ofertas" style="border-top:0;padding-top:0">
+  <div class="wrap"><div class="offers"><article class="offer" id="of-kit"><div class="ohead"><span class="tico"><svg class="ic lg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><div><b>Kit Dono Livre</b><small>Digital · acesso imediato</small></div></div><p class="price">R$ 97</p><ul><li>Autodiagnóstico, modelo de POP e matriz de decisões</li><li>Painel de 5 indicadores e guia Organize em 7 dias</li><li>Bônus: 16 prompts de IA</li></ul><a class="btn btn-line" href="../kit/">Ver o kit</a></article><article class="offer" id="of-sessao"><div class="ohead"><span class="tico"><svg class="ic lg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Sessão de Organização</b><small>2 horas on-line</small></div></div><p class="price">R$ 500</p><ul><li>Leitura do seu Checkup com você</li><li>As 3 prioridades do negócio agora</li><li>Plano de 30 dias por escrito</li></ul><a class="btn btn-gold" href="https://wa.me/5531988597332?text=Ol%C3%A1%2C%20Cl%C3%A1udio.%20Quero%20agendar%20a%20Sess%C3%A3o%20de%20Organiza%C3%A7%C3%A3o." target="_blank" rel="noopener">Quero agendar</a></article><article class="offer" id="of-express"><div class="ohead"><span class="tico"><svg class="ic lg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="M12 3v18M4 7.5l16 9M20 7.5l-16 9"/></svg></span><div><b>Diagnóstico Express</b><small>1 semana</small></div></div><p class="price">R$ 1.997</p><ul><li>Caixa, preço e vendas analisados com os seus números</li><li>Relatório interativo com as prioridades</li><li>Reunião de entrega de 1 hora</li></ul><a class="btn btn-line" href="https://wa.me/5531988597332?text=Ol%C3%A1%2C%20Cl%C3%A1udio.%20Quero%20saber%20do%20Diagn%C3%B3stico%20Express." target="_blank" rel="noopener">Quero o Diagnóstico Express</a></article><article class="offer" id="of-mensal"><div class="ohead"><span class="tico"><svg class="ic lg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></svg></span><div><b>Acompanhamento mensal</b><small>Reunião semanal</small></div></div><p class="price">R$ 1.297/mês</p><ul><li>Uma reunião por semana para decidir e cobrar o combinado</li><li>Painel de indicadores acompanhado de perto</li><li>Rotina de caixa e de vendas implantada aos poucos</li></ul><a class="btn btn-line" href="https://wa.me/5531988597332?text=Ol%C3%A1%2C%20Cl%C3%A1udio.%20Quero%20saber%20do%20Acompanhamento%20mensal." target="_blank" rel="noopener">Quero conversar</a></article></div>
+  <p class="note" style="margin-top:1rem">A forma de pagamento é combinada na conversa. Não sabe qual escolher? Faça o Checkup grátis e eu indico. Trabalha sozinho, sem equipe? <a href="../solo/">Veja o Checkup Solo</a>.</p></div>
+</section>
+<section id="comeca">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Como começa</p><h2>Três passos</h2></div>
+    <style>.tl.tl3{grid-template-columns:repeat(3,1fr)}.tl.tl3::before{right:calc(33.3% - 28px)}@media (max-width:760px){.tl.tl3{grid-template-columns:1fr}.tl.tl3::before{right:auto}}</style>
+    <ol class="tl tl3"><li><span class="dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9 17.5 20 6.5"/></svg></span><b>Checkup grátis</b><p>8 minutos para ver onde a gestão está mais frágil.</p></li><li><span class="dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.7 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span><b>Conversa rápida</b><p>Pelo WhatsApp, para escolher a oferta certa.</p></li><li><span class="dot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m10 8.5 5 2.5-5 2.5v-5Z"/><circle cx="12" cy="12" r="9"/></svg></span><b>Começo na mesma semana</b><p>Agenda combinada e trabalho em andamento.</p></li></ol>
+  </div>
+</section>
+<section id="fim">
+  <div class="wrap"><div class="pilot" style="margin-top:0"><div><h3>Comece pelo Checkup</h3><p>É grátis, leva 8 minutos e o resultado sai na hora.</p></div><div style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="btn btn-gold" href="../checkup/">Fazer meu Checkup</a><a class="btn btn-line" href="https://wa.me/5531988597332?text=Ol%C3%A1%2C%20Cl%C3%A1udio.%20Tenho%20um%20neg%C3%B3cio%20pequeno%20e%20quero%20conversar." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div></div>
+</section>
+<script>
+(function(){const bs=[...document.querySelectorAll(".pick button")];
+bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll(".offer").forEach(o=>o.classList.toggle("hl",o.id==="of-"+b.dataset.of));const t=document.getElementById("of-"+b.dataset.of);if(t&&window.innerWidth<1000)t.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});});})();
+</script>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Inei Management · Belo Horizonte, MG · atendimento em todo o Brasil e exterior</span>
+    <nav aria-label="Rodapé"><a href="../">Início</a><a href="../calculadora/">Calculadora</a><a href="../copiloto/">Copiloto</a><a href="../pequeno-negocio/">Pequeno negócio</a><a href="../solo/">Trabalho solo</a><a href="../kit/">Kit Dono Livre</a><a href="../contato/">Contato</a><a href="../duvidas/#privacidade">Privacidade</a></nav>
+  </div>
+</footer>
+<script src="../app.js"></script>
+</body></html>

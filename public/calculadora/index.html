@@ -1,0 +1,79 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Calculadora de automação | Inei Management</title>
+<meta name="description" content="Simule quanto tempo e dinheiro um agente de IA libera no seu processo e em quanto tempo o investimento se paga.">
+<meta property="og:title" content="Calculadora de automação | Inei Management">
+<meta property="og:description" content="Simule quanto tempo e dinheiro um agente de IA libera no seu processo e em quanto tempo o investimento se paga.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://inei-management.web.app/calculadora/">
+<meta property="og:image" content="https://inei-management.web.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/bodoni-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="../style.css">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../"><b>Inei</b><span>Management</span></a>
+    <ul><li><a href="../checkup/">Checkup</a></li><li><a href="../solucoes/">Soluções</a></li><li><a href="../metodo/">Método</a></li><li><a href="../ia/">IA</a></li><li><a href="../duvidas/">Dúvidas</a></li></ul>
+    <a class="btn btn-wine" href="../contato/">Conversar</a>
+  </div>
+</header>
+<main>
+<section id="calculadora">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Teste de viabilidade</p>
+      <h1 class="ph">Vale a pena automatizar este processo?</h1>
+      <p class="lead">Coloque os números do seu processo. A conta pode mostrar que vale, ou que ainda não vale.</p>
+    </div>
+    <div class="roi" id="roi">
+      <div class="roi-in">
+        
+        
+        <p class="note">O exemplo abaixo é ilustrativo. Troque pelos números do seu processo: a conta pode mostrar que vale, ou que ainda não vale.</p>
+        <label for="rPeople"><span class="row">Pessoas envolvidas no processo <output id="oPeople"></output></span><input type="range" id="rPeople" min="1" max="15" value="5"></label>
+        <label for="rHours"><span class="row">Horas por semana, por pessoa, em tarefas repetitivas <output id="oHours"></output></span><input type="range" id="rHours" min="2" max="30" value="15"></label>
+        <label for="rCost"><span class="row">Custo da hora com encargos <output id="oCost"></output></span><input type="range" id="rCost" min="20" max="120" step="5" value="45"></label>
+        <label for="rShare"><span class="row">Parte que o agente assume <output id="oShare"></output></span><input type="range" id="rShare" min="20" max="80" step="5" value="50"></label>
+        <div class="roi-group">
+          <p class="note">Valores ilustrativos. Informe os da sua realidade.</p>
+          <label for="rInv"><span class="row">Investimento estimado na implantação <output id="oInv"></output></span><input type="range" id="rInv" min="0" max="200000" step="1000" value="32000"></label>
+          <label for="rSus"><span class="row">Sustentação mensal estimada <output id="oSus"></output></span><input type="range" id="rSus" min="0" max="15000" step="250" value="1500"></label>
+          <label for="rOther"><span class="row">Outros custos mensais <output id="oOther"></output></span><input type="range" id="rOther" min="0" max="10000" step="250" value="0"></label>
+        </div>
+        <div class="owner">
+          <p class="eyebrow">Tempo do dono, à parte</p>
+          <label for="rOwnH"><span class="row">Horas do dono por semana neste processo <output id="oOwnH"></output></span><input type="range" id="rOwnH" min="0" max="40" value="5"></label>
+          <label for="rOwnS"><span class="row">Parcela dessas horas que pode ser reduzida <output id="oOwnS"></output></span><input type="range" id="rOwnS" min="0" max="100" step="5" value="30"></label>
+          <p class="row2" style="display:flex;justify-content:space-between"><span>Tempo potencialmente liberado do dono</span><b class="num" id="vOwn" style="font-family:var(--f-mono);color:var(--gold-soft)"></b></p>
+          <p class="note">Estimativa separada: não entra no valor da capacidade da equipe, para não contar o mesmo benefício duas vezes.</p>
+        </div>
+      </div>
+      <div class="roi-out" aria-live="polite">
+        <div><p class="lbl">Capacidade liberada da equipe</p><p class="big num" id="vHours"></p></div>
+        <div><p class="lbl">Valor estimado dessa capacidade</p><p class="big num" id="vMonth"></p><p class="note" id="vYear"></p></div>
+        <div>
+          <p class="row2"><span>Custos recorrentes considerados</span><b class="num" id="vCost"></b></p>
+          <p class="row2"><span>Saldo mensal modelado</span><b class="num" id="vNet"></b></p>
+        </div>
+        <div><p class="lbl">Retorno simples estimado</p><p class="big num" id="vPay" style="font-size:2rem"></p></div>
+        <p class="note">Capacidade liberada não representa necessariamente dinheiro economizado. O resultado depende do uso das horas e dos custos reais. Não estão incluídos custos de plataforma, consumo de IA e integrações. Todo projeto começa medindo a linha de base.</p>
+        <a class="btn btn-wine" href="../contato/">Calcular com meus números</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="next"><div class="wrap"><p>Quer fazer a conta com os números da sua empresa?</p><div><a class="btn btn-wine" href="../contato/">Agendar conversa</a><a class="btn btn-line" href="https://wa.me/5531988597332?text=Ol%C3%A1%2C%20Cl%C3%A1udio.%20Vim%20pelo%20site%20e%20quero%20conversar%20a%20respeito%20da%20gest%C3%A3o%20da%20minha%20empresa." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Inei Management · Belo Horizonte, MG · atendimento em todo o Brasil e exterior</span>
+    <nav aria-label="Rodapé"><a href="../">Início</a><a href="../calculadora/">Calculadora</a><a href="../copiloto/">Copiloto</a><a href="../pequeno-negocio/">Pequeno negócio</a><a href="../solo/">Trabalho solo</a><a href="../kit/">Kit Dono Livre</a><a href="../contato/">Contato</a><a href="../duvidas/#privacidade">Privacidade</a></nav>
+  </div>
+</footer>
+<script src="../app.js"></script>
+</body></html>

@@ -1,0 +1,26 @@
+name: Publicar site no Firebase
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar chave do Firebase
+        id: chave
+        env:
+          SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_INEI_MANAGEMENT }}
+        run: |
+          if [ -n "$SA" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; echo "Chave do Firebase ainda não configurada: publicação pulada."; fi
+      - name: Publicar no Firebase Hosting
+        if: steps.chave.outputs.ok == 'true'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_INEI_MANAGEMENT }}
+          projectId: inei-management
+          channelId: live
