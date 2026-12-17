@@ -73,12 +73,12 @@ const QS = [
 ];
 const PRIO = [
  ["Estratégia","Sem metas claras, cada área puxa para um lado e o esforço não soma.","Diagnóstico de Gestão"],
- ["Financeiro","Preço e margem sem critério fazem a empresa crescer em faturamento e encolher em caixa.","Kit Margem e Preço e Agente Financeiro"],
+ ["Financeiro","Preço e margem sem critério fazem a empresa crescer em faturamento e encolher em caixa.","Kit Margem e Preço e Diagnóstico de Gestão"],
  ["Comercial","Sem funil medido, você não sabe onde perde venda nem quanto vale cada centavo investido em marketing.","Estruturação comercial e gestão integrada ao marketing"],
  ["Operações","Sem padrão escrito, a qualidade depende de quem está no turno e o dono vira apagador de incêndio.","Padronização de processos"],
  ["Pessoas","Papéis indefinidos e dependência de pessoas-chave travam o crescimento e cansam a equipe.","Treinamento de equipes e matriz de polivalência"],
  ["Projetos","Melhorias começam e não terminam; o mesmo problema volta todo mês.","Projeto Lean Seis Sigma"],
- ["Dados","Decidir sem painel é dirigir sem velocímetro: você só percebe o problema quando ele já custou caro.","Copiloto do Dono"],
+ ["Dados","Decidir sem painel é dirigir sem velocímetro: você só percebe o problema quando ele já custou caro.","Painel de indicadores no Diagnóstico de Gestão"],
  ["Governança","Sem ritos e alçadas, toda decisão sobe para você e a empresa não anda sem a sua presença.","Kit Dono Livre e COO fracionado"]
 ];
 const LABELS = ["Nada a ver","Pouco","Em parte","Quase","Totalmente"];
@@ -138,6 +138,7 @@ $id("resSol").onclick=()=>{ location.href="../solucoes/?foco=checkup"; };
 }
 
 /* ===== Portfólio ===== */
+const MOSTRAR_IA = false; /* true reabre a frente de IA no site */
 const AXES = ["Gestão","Marketing","Vendas","Operação com IA","Pessoas"];
 const DEGRAUS = ["Entrada","Diagnóstico","Implantação","Direção"];
 const SOL = [
@@ -152,7 +153,7 @@ const SOL = [
  {id:"raiox",n:"Raio-X de posicionamento",a:1,d:0,p:2500,m:false,dor:"Marca que não se diferencia.",e:"Leitura de público, proposta de valor e mensagem central, com recomendações práticas.",pz:"1 a 2 semanas"},
  {id:"diagmkt",n:"Diagnóstico de marketing e funil",a:1,d:1,p:8000,m:false,dor:"Investe em marketing sem saber o retorno.",e:"Canais, funil, custo por lead e conversão analisados, com plano de 6 meses.",pz:"3 a 4 semanas"},
  {id:"mktint",n:"Gestão integrada ao marketing",a:1,d:2,p:24000,m:false,dor:"Marketing desligado do caixa.",e:"Posicionamento, funil com indicadores, calendário de conteúdo e plano de lançamentos ligados às metas de venda.",pz:"2 a 4 meses"},
- {id:"conteudo",n:"Máquina de Conteúdo e Lançamentos",a:1,d:2,p:25000,m:false,dor:"Conteúdo irregular e lançamentos improvisados.",e:"Agentes que geram pauta, roteiros e peças, reaproveitam conteúdo e leem o funil de lançamento.",pz:"6 a 10 semanas"},
+ {id:"conteudo",n:"Máquina de Conteúdo e Lançamentos",a:1,d:2,p:25000,m:false,dor:"Conteúdo irregular e lançamentos improvisados.",e:"Calendário de conteúdo, roteiros e peças planejados junto com o funil de lançamento.",pz:"6 a 10 semanas"},
  {id:"dirmkt",n:"Direção de marketing fracionada",a:1,d:3,p:8000,m:true,dor:"Sem alguém que responda pelo marketing.",e:"Planejamento, gestão de fornecedores, indicadores e reunião mensal de resultado.",pz:"6 a 12 meses"},
  {id:"roteiro",n:"Roteiro de conversa comercial",a:2,d:0,p:1500,m:false,dor:"Cada vendedor conduz de um jeito.",e:"Roteiro de uma página da primeira conversa ao fechamento, com objeções mapeadas.",pz:"1 semana"},
  {id:"diagcom",n:"Diagnóstico comercial",a:2,d:1,p:8000,m:false,dor:"Não saber onde a venda se perde.",e:"Funil, taxas, ciclo de venda e motivos de perda analisados, com plano de ação.",pz:"3 a 4 semanas"},
@@ -164,7 +165,7 @@ const SOL = [
  {id:"copiloto",n:"Copiloto de Gestão com IA",a:3,d:2,p:22000,m:false,dor:"Dono sozinho nas decisões.",e:"Assistente com os dados da empresa, relatório semanal, alertas e pauta da reunião de gestão.",pz:"4 a 8 semanas"},
  {id:"agentes",n:"Implantação com agentes",a:3,d:2,p:22000,m:false,dor:"Horas de trabalho repetitivo todos os dias.",e:"Um ou mais agentes do catálogo, com piloto supervisionado e meta combinada.",pz:"6 a 14 semanas"},
  {id:"opia",n:"Operação Assistida por IA",a:3,d:3,p:90000,m:false,dor:"Quer escalar sem inchar a equipe.",e:"Diagnóstico, Copiloto do Dono, três a cinco agentes e três meses de direção de operações.",pz:"4 a 6 meses"},
- {id:"trein",n:"Treinamento de equipes",a:4,d:0,p:4000,m:false,dor:"Equipe que não sustenta o padrão.",e:"Trilhas em gestão, processos, melhoria contínua e uso de IA, presencial ou on-line.",pz:"1 dia a 3 meses"},
+ {id:"trein",n:"Treinamento de equipes",a:4,d:0,p:4000,m:false,dor:"Equipe que não sustenta o padrão.",e:"Trilhas em gestão, processos e melhoria contínua, presencial ou on-line.",pz:"1 dia a 3 meses"},
  {id:"poli",n:"Matriz de polivalência",a:4,d:1,p:3500,m:false,dor:"Dependência de pessoas-chave.",e:"Mapa de quem sabe fazer o quê, risco de dependência e plano de capacitação.",pz:"2 semanas"},
  {id:"mentoria",n:"Mentoria de lideranças",a:4,d:3,p:4000,m:true,dor:"Líderes técnicos sem preparo de gestão.",e:"Encontros quinzenais com líderes, plano individual e acompanhamento de metas.",pz:"6 meses"}
 ];
@@ -184,6 +185,14 @@ const TRAILS = [
  {n:"Autonomia e direção", ids:["donolivre","padr","coo","conselho","copiloto","poli","mentoria"], why:"organizam processos, responsabilidades e ritos para reduzir a dependência do dono"}
 ];
 const FRONT_SOL = [["diag","conselho"],["kit","copiloto"],["diagcom","estcom","mktint"],["padr","lss","donolivre"],["trein","poli","mentoria"],["lss","padr"],["copiloto","mapaia"],["donolivre","coo","conselho"]];
+if(!MOSTRAR_IA){
+  const fora = new Set(SOL.filter(s=>s.a===3 || s.id==="sdr").map(s=>s.id));
+  for(let i=SOL.length-1;i>=0;i--) if(fora.has(SOL[i].id)) SOL.splice(i,1);
+  for(let i=PAINS.length-1;i>=0;i--){ PAINS[i][1]=PAINS[i][1].filter(id=>!fora.has(id)); if(/IA/.test(PAINS[i][0]) || !PAINS[i][1].length) PAINS.splice(i,1); }
+  TRAILS.forEach(t=>t.ids=t.ids.filter(id=>!fora.has(id)));
+  FRONT_SOL.forEach((l,i)=>FRONT_SOL[i]=l.filter(id=>!fora.has(id)));
+  FRONT_SOL[6] = FRONT_SOL[6].length ? FRONT_SOL[6] : ["diag","padr"];
+}
 let picked = store.get("inei-pacote") || [];
 if($id("cards")){
 let fPain=null, fAxis=null, fStep=null, showAll=false, focus=null, expanded=false;
@@ -196,7 +205,7 @@ PAINS.forEach((p,i)=>painsEl.appendChild(mk(p[0],"pain",()=>{ const nf=fPain===i
 document.getElementById("showAll").onclick=()=>{showAll=true;drawCards();};
 document.getElementById("showMore").onclick=()=>{expanded=true;drawCards();};
 axesEl.appendChild(mk("Todas","",()=>{fAxis=null;drawChips();drawCards();}));
-AXES.forEach((a,i)=>axesEl.appendChild(mk(a,"",()=>{fAxis=i;drawChips();drawCards();})));
+AXES.forEach((a,i)=>(MOSTRAR_IA || i!==3) && axesEl.appendChild(mk(a,"",()=>{fAxis=i;drawChips();drawCards();})));
 stepsEl.appendChild(mk("Todos","",()=>{fStep=null;drawChips();drawCards();}));
 DEGRAUS.forEach((d,i)=>stepsEl.appendChild(mk(`${i+1}. ${d}`,"",()=>{fStep=i;drawChips();drawCards();})));
 function drawChips(){
